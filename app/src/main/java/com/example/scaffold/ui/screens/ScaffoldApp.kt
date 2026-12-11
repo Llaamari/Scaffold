@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.scaffold.ui.navigation.Routes
 
 @Composable
 fun ScaffoldApp() {
@@ -11,17 +12,17 @@ fun ScaffoldApp() {
 
     NavHost(
         navController = navController,
-        startDestination = "home"
+        startDestination = Routes.HOME
     ) {
-        composable(route = "home") {
+        composable(route = Routes.HOME) {
             MainScreen(navController)
         }
 
-        composable(route = "info") {
+        composable(route = Routes.INFO) {
             InfoScreen(navController)
         }
 
-        composable(route = "settings") {
+        composable(route = Routes.SETTINGS) {
             SettingsScreen(navController)
         }
     }

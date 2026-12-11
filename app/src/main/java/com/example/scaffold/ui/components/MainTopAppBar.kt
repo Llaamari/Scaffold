@@ -17,7 +17,10 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavController
+import com.example.scaffold.R
+import com.example.scaffold.ui.navigation.Routes
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -41,7 +44,7 @@ fun MainTopAppBar(
             ) {
                 Icon(
                     imageVector = Icons.Filled.Menu,
-                    contentDescription = "Open menu"
+                    contentDescription = stringResource(R.string.open_menu)
                 )
             }
         },
@@ -51,7 +54,7 @@ fun MainTopAppBar(
             ) {
                 Icon(
                     imageVector = Icons.Filled.MoreVert,
-                    contentDescription = "Open submenu"
+                    contentDescription = stringResource(R.string.open_submenu)
                 )
             }
 
@@ -60,18 +63,22 @@ fun MainTopAppBar(
                 onDismissRequest = { expanded = false }
             ) {
                 DropdownMenuItem(
-                    text = { Text("Info") },
+                    text = {
+                        Text(stringResource(R.string.info_title))
+                    },
                     onClick = {
                         expanded = false
-                        navController.navigate("info")
+                        navController.navigate(Routes.INFO)
                     }
                 )
 
                 DropdownMenuItem(
-                    text = { Text("Settings") },
+                    text = {
+                        Text(stringResource(R.string.settings_title))
+                    },
                     onClick = {
                         expanded = false
-                        navController.navigate("settings")
+                        navController.navigate(Routes.SETTINGS)
                     }
                 )
             }

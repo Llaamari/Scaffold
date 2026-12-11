@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">Scaffold</string>
+
+    <!-- Screen titles -->
+    <string name="home_title">My app</string>
+    <string name="info_title">Info</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Screen content -->
+    <string name="home_screen">Home Screen</string>
+    <string name="info_screen">Info Screen</string>
+    <string name="settings_screen">Settings Screen</string>
+
+    <!-- Content descriptions -->
+    <string name="back">Back</string>
+    <string name="open_menu">Open menu</string>
+    <string name="open_submenu">Open submenu</string>
 </resources>
